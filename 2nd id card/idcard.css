@@ -1,0 +1,250 @@
+body {
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.card {
+  width: 340px;
+  height: 490px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* FRONT */
+.logo {
+  display: flex;
+  justify-content: center;
+}
+.logo img {
+  width: 320px;
+  height: 70px;
+}
+
+.title {
+  background: #c89b3c;
+  color: #000;
+  text-align: center;
+  padding: 6px;
+  margin: 10px 0;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.content {
+  text-align: center;
+}
+
+.photo {
+  width: 130px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #c89b3c;
+  border-radius: 8px;
+  margin: 10px auto;
+}
+
+.info h3 {
+  margin: 3px 0 5px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.info p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  justify-content: center;
+  text-align: center;
+  padding: 2px;
+}
+
+.press {
+  position: absolute;
+  background: red;
+  color: white;
+  width: 100%;
+  height: 55px;
+  font-size: 65px;
+  font-weight: bold;
+  text-align: center;
+
+  bottom: 0;
+  left: 0;
+  border-radius: 0px 0px 10px 10px;
+  font-family: "Times New Roman", Times, serif;
+  letter-spacing: 5px;
+  padding: 0px 0px 14px 0px;
+}
+.middle-section {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 4px;
+}
+.samatal {
+  position: absolute;
+  left: -92px;
+  top: 260px;
+  transform: rotate(-90deg);
+  font-weight: bold;
+  background-color: red;
+  color: white;
+  padding: 0px 2px;
+  font-size: 18px;
+  width: 270px;
+  text-align: center;
+  letter-spacing: 5px;
+}
+.the-samatal {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.expire p {
+  position: absolute;
+  right: -30px;
+  top: 170px;
+  transform: rotate(-90deg);
+  font-weight: bold;
+  background-color: green;
+  color: white;
+  padding: 1px 4px;
+  width: 160px;
+  letter-spacing: 4px;
+  font-size: 26px;
+}
+.expire span {
+  font-size: 13px;
+  letter-spacing: 0.8px;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 1px 3px;
+}
+*/ .front-footer {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* BACK */
+.back .warning {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0;
+}
+.property-card {
+  display: flex;
+  justify-content: center;
+  padding: 2px;
+}
+.property-card p {
+  font-size: 18px;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 0;
+  background-color: rgb(12, 191, 12);
+  font-weight: 600;
+  color: white;
+  border-radius: 5px;
+  width: 230px;
+}
+.back-logo {
+  display: flex;
+  justify-content: center;
+}
+
+.back-logo img {
+  width: 320px;
+  height: 70px;
+}
+.qr-section {
+  display: flex;
+  justify-content: space-around;
+  /* margin: 15px 0; */
+}
+
+.qr-section img {
+  width: 90px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.qr-section span {
+  display: block;
+  font-size: 12px;
+  text-align: center;
+  color: red;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+.return-text {
+  text-align: center;
+  font-size: 16px;
+  color: red;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.address {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.office-address {
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+.address h4 {
+  background: rgb(12, 191, 12);
+  color: white;
+  padding: 6px;
+  font-size: 16px;
+  border-radius: 8px;
+  width: 120px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.address p {
+  font-size: 17px;
+  margin: 0 10px;
+  padding: 2px;
+  font-weight: 600;
+}
+.signature {
+  display: flex;
+  justify-content: center;
+}
+.signature img {
+  width: 170px;
+  height: 35px;
+  margin-top: 4px;
+}
+.authurised-sgn {
+  margin-top: 1px;
+  margin-bottom: 0;
+}
+.issure-date {
+  margin-top: 10px;
+}
+.footer {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+}
